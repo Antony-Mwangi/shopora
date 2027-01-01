@@ -24,3 +24,145 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Dark application theme with readable contrast across all pages. */
+body,
+main {
+  background: #07111f !important;
+  color: #e5e7eb;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+main,
+section,
+article,
+aside,
+header,
+footer {
+  min-width: 0;
+}
+
+.bg-white,
+.bg-slate-50,
+.bg-slate-100,
+[class*="bg-[#F8FAFC]"],
+[class*="bg-[#F0FDF4]"],
+[class*="bg-[#EFF6FF]"] {
+  background-color: #111827 !important;
+}
+
+.bg-slate-200,
+.bg-slate-300 {
+  background-color: #334155 !important;
+}
+
+[class*="bg-white/95"],
+[class*="bg-white/10"],
+[class*="bg-white/5"] {
+  background-color: rgba(17, 24, 39, 0.95) !important;
+}
+
+.border-slate-100,
+.border-slate-200,
+.border-slate-300,
+.border-slate-400,
+[class*="border-white/10"] {
+  border-color: #334155 !important;
+}
+
+[class*="text-[#102A43]"],
+[class*="text-[#1E293B]"],
+.text-black {
+  color: #f8fafc !important;
+}
+
+[class*="text-[#64748B]"],
+.text-slate-500,
+.text-slate-600,
+.text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+.text-slate-300,
+.text-slate-200 {
+  color: #cbd5e1 !important;
+}
+
+[class*="text-[#16A34A]"],
+[class*="text-[#22C55E]"] {
+  color: #4ade80 !important;
+}
+
+.text-red-700,
+.text-red-600 {
+  color: #fca5a5 !important;
+}
+
+.text-green-700 {
+  color: #86efac !important;
+}
+
+.bg-red-50 {
+  background-color: #3f1d24 !important;
+}
+
+.bg-green-50 {
+  background-color: #123524 !important;
+}
+
+[class*="hover:bg-slate-50"]:hover,
+[class*="hover:bg-slate-100"]:hover,
+[class*="hover:bg-[#F8FAFC]"]:hover {
+  background-color: #1f2937 !important;
+}
+
+input,
+select,
+textarea {
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
+  border-color: #475569 !important;
+  max-width: 100%;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #64748b !important;
+}
+
+option {
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+table {
+  color: #e5e7eb;
+}
+
+thead,
+.bg-slate-50 {
+  color: #cbd5e1;
+}
+
+@media (max-width: 640px) {
+  main {
+    padding: 1rem !important;
+  }
+
+  h1 {
+    font-size: 1.75rem !important;
+    line-height: 2.1rem !important;
+  }
+
+  .rounded-xl,
+  .rounded-2xl {
+    border-radius: 0.75rem !important;
+  }
+
+  table {
+    font-size: 0.8125rem;
+  }
+}
